@@ -11,14 +11,11 @@ node_modules
 dist
 dist-ssr
 *.local
-src/main
-src/Home
 vite.config.js
 package.json
 index.html
 eslint.config.js
-app.css
-src/components
+src/index.css
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
